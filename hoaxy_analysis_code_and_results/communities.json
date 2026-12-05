@@ -1,0 +1,70 @@
+{
+  "modularity": 0.17705206558352593,
+  "n_communities": 9,
+  "n_ge50": 9,
+  "communities_ge50": [
+    {
+      "size": 1619,
+      "internal_density": 0.006525568210015339,
+      "avg_clustering_within": 0.2509646646587521,
+      "mean_claim_share": 0.9623604666567174,
+      "mean_outdeg": 40.63990117356393
+    },
+    {
+      "size": 1611,
+      "internal_density": 0.007683202825296584,
+      "avg_clustering_within": 0.12246691710502387,
+      "mean_claim_share": 0.9576331408501854,
+      "mean_outdeg": 49.041589075108625
+    },
+    {
+      "size": 1080,
+      "internal_density": 0.005740912367418392,
+      "avg_clustering_within": 0.2120398730222984,
+      "mean_claim_share": 0.9598110044480717,
+      "mean_outdeg": 38.81203703703704
+    },
+    {
+      "size": 913,
+      "internal_density": 0.004107338444687842,
+      "avg_clustering_within": 0.1272378320259069,
+      "mean_claim_share": 0.9579200301049513,
+      "mean_outdeg": 30.170865279299015
+    },
+    {
+      "size": 906,
+      "internal_density": 0.004334516361152781,
+      "avg_clustering_within": 0.14248187329711054,
+      "mean_claim_share": 0.9316486112498873,
+      "mean_outdeg": 32.397350993377486
+    },
+    {
+      "size": 798,
+      "internal_density": 0.006452769313497043,
+      "avg_clustering_within": 0.25055517214251766,
+      "mean_claim_share": 0.9617988881961883,
+      "mean_outdeg": 40.27568922305765
+    },
+    {
+      "size": 571,
+      "internal_density": 0.005880726334224352,
+      "avg_clustering_within": 0.10647249238782558,
+      "mean_claim_share": 0.9566167837319899,
+      "mean_outdeg": 29.721541155866902
+    },
+    {
+      "size": 533,
+      "internal_density": 0.0065383910056567305,
+      "avg_clustering_within": 0.19814419047853474,
+      "mean_claim_share": 0.9654556556897866,
+      "mean_outdeg": 30.868667917448406
+    },
+    {
+      "size": 320,
+      "internal_density": 0.009247648902821317,
+      "avg_clustering_within": 0.07803248580421643,
+      "mean_claim_share": 0.9619421107760597,
+      "mean_outdeg": 32.028125
+    }
+  ]
+}

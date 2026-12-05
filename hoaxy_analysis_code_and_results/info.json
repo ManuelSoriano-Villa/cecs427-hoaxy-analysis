@@ -1,0 +1,12 @@
+{
+  "rows": 2132235,
+  "site_type_counts": {
+    "claim": 1746867,
+    "fact_checking": 385368
+  },
+  "date_min": "2016-05-16 05:54:15",
+  "date_max": "2016-11-07 23:59:54",
+  "self_loops_dropped": 0,
+  "nodes": 346573,
+  "edges": 1091552
+}

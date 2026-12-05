@@ -1,0 +1,4 @@
+PLOS_hoaxy_network_dataset/
+*.zip
+**/out/*.parquet
+**/out/*.pkl

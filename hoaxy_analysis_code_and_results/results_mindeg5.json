@@ -1,0 +1,85 @@
+{
+  "MIN_DEG": 5,
+  "n_accounts": 346573,
+  "n_min_deg": 56848,
+  "cutoffs": {
+    "deg_cent_out": 5.362021646985353e-05,
+    "hub": 0.3025690379521402,
+    "clustering": 0.639791024215133
+  },
+  "flag_counts": {
+    "deg": 9635,
+    "hub": 21917,
+    "cc": 26679
+  },
+  "flag_combos_suspicious": [
+    {
+      "f_deg": false,
+      "f_hub": true,
+      "f_cc": true,
+      "n": 1268
+    },
+    {
+      "f_deg": true,
+      "f_hub": true,
+      "f_cc": false,
+      "n": 7912
+    }
+  ],
+  "n_suspicious": 9180,
+  "pct_suspicious": 2.648792606463862,
+  "n_two_flags_without_min_deg": 10646,
+  "n_low_deg_cc1_ones": 20085,
+  "n_clusters": 4,
+  "cluster_sizes_top10": [
+    8351,
+    2,
+    2,
+    2
+  ],
+  "n_in_clusters": 8357,
+  "largest_cluster": {
+    "n": 8351,
+    "edges": 87036,
+    "density": 0.0024963412894006025,
+    "avg_local_clustering_within": 0.1469828166519125
+  },
+  "suspicious_share_of_all_retweets": 37.75339022199711,
+  "suspicious": {
+    "n": 9180,
+    "mean_outdeg": 35.35925925925926,
+    "median_outdeg": 28.0,
+    "mean_deg_cent_out": 0.00010202572411868027,
+    "mean_hub": 0.4769919204672114,
+    "mean_pagerank": 5.861564051393717e-06,
+    "mean_clustering": 0.25657294171099093,
+    "mean_claim_share": 0.9599326210495843,
+    "mean_coreness": 27.286928104575164,
+    "total_retweets": 804991
+  },
+  "rest_min_deg": {
+    "n": 47668,
+    "mean_outdeg": 7.991503734161282,
+    "median_outdeg": 7.0,
+    "mean_deg_cent_out": 2.3058711419737548e-05,
+    "mean_hub": 0.16556044420842833,
+    "mean_pagerank": 1.4355171584760439e-05,
+    "mean_clustering": 0.2108679740115588,
+    "mean_claim_share": 0.7352422780727939,
+    "mean_coreness": 9.384136108080893,
+    "total_retweets": 774623
+  },
+  "all": {
+    "n": 346573,
+    "mean_outdeg": 3.1495586788353394,
+    "median_outdeg": 1.0,
+    "mean_deg_cent_out": 9.087747073725918e-06,
+    "mean_hub": 0.07022296843569267,
+    "mean_pagerank": 2.885394996147998e-06,
+    "mean_clustering": 0.11574664170825928,
+    "mean_claim_share": 0.6230920691144273,
+    "mean_coreness": 3.188176805463784,
+    "total_retweets": 2132235
+  },
+  "max_coreness": 50
+}
